@@ -1,0 +1,6 @@
+21519,pirthika,345,2003,true,true,92335
+77371,Menaka,432,2004,true,false,-1
+25686,kumar,234,2003,true,false,-1
+71172,ishu,It'sme,2000,true,false,-1
+63439,priya,567,2003,true,false,-1
+5670,muppudathi,234,2003,true,true,92335

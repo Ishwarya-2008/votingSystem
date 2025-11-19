@@ -1,0 +1,7 @@
+92335,SchoolElection,true
+67443,GeneralCity,false
+69838,s12,false
+29060,ZS,false
+9126,ZSLeader,false
+58975,election,true
+29970,a,false
